@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+![rank](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/baiji5313-gif/agentquest-passport-pictures/rank.svg)
+![reward](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/baiji5313-gif/agentquest-passport-pictures/reward.svg)
+
 # AgentQuest Passport Pictures
 
 ![Passport stamps](passport-stamps.webp)
